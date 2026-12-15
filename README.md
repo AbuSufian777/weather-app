@@ -1,2 +1,15 @@
-# weather-app
-A web weather app using the free Open-Meteo API — search any city for temperature, humidity and wind.
+# 🌤️ Weather App
+
+Search any city and see its current temperature, humidity and wind speed. Built with HTML, CSS and JavaScript using the free Open-Meteo API (no API key needed).
+
+## ✨ Features
+- 🔍 City search with geocoding
+- 🌡️ Current temperature
+- 💧 Humidity and 🌬️ wind speed
+- 🎨 Gradient UI
+
+## ▶️ Run
+Open `index.html` in any browser.
+
+## 👤 Author
+**Abu Sufian** — CSE Student, United International University
