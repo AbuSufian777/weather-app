@@ -1,6 +1,6 @@
 const form = document.getElementById("searchForm");
 const input = document.getElementById("cityInput");
-const result = document.getElementById("result");
+const result = document.getElementById("result"); function escapeHtml(text) { const div = document.createElement("div"); div.textContent = text; return div.innerHTML; }
 
 form.addEventListener("submit", async function (event) {
   event.preventDefault();
@@ -21,7 +21,7 @@ form.addEventListener("submit", async function (event) {
     const weatherData = await weatherRes.json();
     const current = weatherData.current;
     result.innerHTML =
-      "<h2>" + place.name + ", " + (place.country || "") + "</h2>" +
+      "<h2>" + escapeHtml(place.name) + ", " + escapeHtml(place.country || "") + "</h2>" +
       "<div class='temp'>" + current.temperature_2m + "°C</div>" +
       "<p>💧 Humidity: " + current.relative_humidity_2m + "%</p>" +
       "<p>🌬️ Wind: " + current.wind_speed_10m + " km/h</p>";
