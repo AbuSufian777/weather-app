@@ -12,4 +12,4 @@ Search any city and see its current temperature, humidity and wind speed. Built 
 Open `index.html` in any browser.
 
 ## 👤 Author
-**Abu Sufian** — CSE Student, United International University
+**Abu Sufian** — CSE Student | Open Learner
